@@ -76,7 +76,7 @@ def send_random_video(message):
 # --- Comando /start ---
 @bot.message_handler(commands=['start'])
 def send_welcome(message):
-    bot.reply_to(message, "🎬 Bot de videos activo! Escribe /video para ver un video aleatorio del grupo.")
+    bot.reply_to(message, "🎬 Bot de videos activo! Escribe /videos para ver un video aleatorio del grupo.")
 
 # --- Iniciar bot ---
 print("Bot iniciado...")
@@ -84,5 +84,6 @@ print("Bot iniciado...")
 # Intentamos cargar el historial al iniciar (opcional)
 # Para activarlo, descomenta las siguientes líneas y reemplaza -100XXXXXXXXX por tu ID de grupo
 # fetch_history(-100XXXXXXXXX)
+
 
 bot.infinity_polling()
